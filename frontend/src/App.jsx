@@ -2,7 +2,7 @@ import { Routes, Route, Navigate } from 'react-router-dom'
 import Login from './pages/Login'
 import SymptomChecker from './pages/SymptomChecker'
 import Register from './pages/Register'
-import Dashboard from './pages/Dashboard'
+import Dashboard from "./pages/DashBoard";
 import Chat from './pages/Chat'
 import ProtectedRoute from './components/ProtectedRoute'
 import AppLayout from './layouts/AppLayout'
