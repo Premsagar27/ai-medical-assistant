@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react'
 import { FiPlus, FiCalendar, FiEdit2, FiX, FiTrash2 } from 'react-icons/fi'
 import toast from 'react-hot-toast'
-import appointmentService from '../services/appointmentService'
+import appointmentService from "../services/AppointmentService";
 import LoadingSpinner from '../components/LoadingSpinner'
 
 const initialForm = {
