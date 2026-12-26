@@ -21,7 +21,7 @@ WORKDIR /app
 
 COPY --from=builder /app/target/ai-medical-assistant-0.0.1-SNAPSHOT.jar app.jar
 
-ENV TESSERACT_DATA_PATH=/usr/share/tesseract-ocr/5/tessdata
+ENV TESSDATA_PREFIX=/usr/share/tesseract-ocr/5/tessdata/
 
 EXPOSE 8080
 
