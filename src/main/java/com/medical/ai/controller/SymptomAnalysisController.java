@@ -24,8 +24,7 @@ public class SymptomAnalysisController {
     public ResponseEntity<SymptomAnalysisResponse> analyzeSymptoms(@AuthenticationPrincipal UserDetails userDetails,
             @RequestBody SymptomAnalysisRequest request) {
 
-        SymptomAnalysisResponse response =
-                symptomAnalysisService.analyzeSymptoms(
+        SymptomAnalysisResponse response = symptomAnalysisService.analyzeSymptoms(
                         userDetails.getUsername(), request);
 
         return ResponseEntity.ok(response);
