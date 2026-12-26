@@ -16,10 +16,11 @@ import java.io.IOException;
 @Service
 public class OCRService {
 
-    @Value("${ocr.tesseract.datapath:C:/Program Files/Tesseract-OCR/tessdata}")
+    @Value("${ocr.tesseract.datapath:/usr/share/tesseract-ocr/5/tessdata}")
     private String tessDataPath;
 
-    public String extractText(MultipartFile file) throws IOException, TesseractException {
+    public String extractText(MultipartFile file)
+            throws IOException, TesseractException {
 
         if (file == null || file.isEmpty()) {
             throw new IllegalArgumentException("Please upload an image");
