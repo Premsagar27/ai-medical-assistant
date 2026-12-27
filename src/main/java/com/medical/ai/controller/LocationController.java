@@ -43,8 +43,7 @@ public class LocationController {
                     lat, lon, lat, lon
             );
 
-            String url =
-                    "https://lz4.overpass-api.de/api/interpreter";
+            String url = "https://overpass.private.coffee/api/interpreter";
 
             RestTemplate restTemplate = new RestTemplate();
 
